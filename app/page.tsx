@@ -3,13 +3,15 @@
 
 import { useEffect, useState } from "react";
 import {
-  Search,
   SlidersHorizontal,
   GitCompareArrows,
   X,
   ChevronLeft,
   ChevronRight,
-  ExternalLink
+  ExternalLink,
+  MapPin,
+  Phone,
+  Mail
 } from "lucide-react";
 import { supabase } from "@/lib/supabase";
 import type { Product } from "@/lib/types";
@@ -23,6 +25,33 @@ const categories = [
   "실리콘 고점착 필름",
   "불소 이형필름",
   "비실리콘계 이형필름"
+];
+
+const contacts = [
+  {
+    department: "KOREA HEAD OFFICE",
+    name: "송기택 상무",
+    phones: ["+82 10 8243 9878"],
+    emails: ["bd@osungpaper.co.kr", "osung@osungpaper.co.kr"]
+  },
+  {
+    department: "VINA CORPORATION",
+    name: "신인수 법인장",
+    phones: ["+84 96 330 8667", "+82 10 9907 9086"],
+    emails: ["shin.insu@osrvina.com", "bdvn@osungpaper.co.kr"]
+  },
+  {
+    department: "VINA CORPORATION",
+    name: "김요한 과장",
+    phones: ["+84 34 847 0668", "+84 97 118 7213"],
+    emails: ["kim.yohan@osrvina.com", "osrbusiness@osrvina.com"]
+  },
+  {
+    department: "VINA CORPORATION",
+    name: "송광준 주임",
+    phones: ["+84 35 615 4988", "+82 10 3904 7586"],
+    emails: ["song.kwangjun@osrvina.com", "osrbusiness@osrvina.com"]
+  }
 ];
 
 export default function Home() {
@@ -116,7 +145,6 @@ export default function Home() {
     setLoading(false);
   }
 
-  // 모든 검색 조건이 변경되면 첫 페이지부터 다시 조회
   useEffect(() => {
     loadProducts(0);
     setPage(0);
@@ -133,7 +161,6 @@ export default function Home() {
     tackMax
   ]);
 
-  // 페이지 이동 시 해당 페이지 조회
   useEffect(() => {
     loadProducts(page);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -208,6 +235,8 @@ export default function Home() {
   return (
     <main>
       <header className="topbar">
+
+        {/* 회사 로고 및 메뉴 */}
         <div className="shell topinner">
           <div className="brand">
             <div className="brandmark">OS</div>
@@ -233,6 +262,85 @@ export default function Home() {
             </a>
           </nav>
         </div>
+
+        {/* 담당자 연락처 영역 */}
+        <section className="contact-section">
+          <div className="shell">
+
+            <div className="contact-title-row">
+              <div>
+                <div className="contact-main-title">
+                  COMPANY CONTACT
+                </div>
+                <div className="contact-sub-title">
+                  O SUNG RF VINA · BUSINESS CONTACT INFORMATION
+                </div>
+              </div>
+              <div className="contact-title-line" />
+            </div>
+
+            {/* 한국 본사 */}
+            <div className="contact-department">
+              <div className="contact-department-title">
+                <span className="department-number">01</span>
+                KOREA HEAD OFFICE
+                <span className="department-korean">
+                  한국 본사
+                </span>
+              </div>
+
+              <div className="contact-card-grid korea-grid">
+                {contacts
+                  .filter(person => person.department === "KOREA HEAD OFFICE")
+                  .map(person => (
+                    <ContactCard key={person.name} person={person} />
+                  ))}
+              </div>
+            </div>
+
+            {/* 베트남 법인 */}
+            <div className="contact-department">
+              <div className="contact-department-title">
+                <span className="department-number">02</span>
+                VINA CORPORATION
+                <span className="department-korean">
+                  베트남 법인
+                </span>
+              </div>
+
+              <div className="contact-card-grid vina-grid">
+                {contacts
+                  .filter(person => person.department === "VINA CORPORATION")
+                  .map(person => (
+                    <ContactCard key={person.name} person={person} />
+                  ))}
+              </div>
+            </div>
+
+            {/* 회사 주소 */}
+            <div className="company-address-box">
+              <div className="address-icon">
+                <MapPin size={19} />
+              </div>
+
+              <div className="address-content">
+                <div className="address-title">
+                  COMPANY ADDRESS
+                  <span>본사 및 법인 소재지</span>
+                </div>
+
+                <address>
+                  Lô CN1-1, Khu công nghiệp Quế Võ 3,
+                  <br className="address-break" />
+                  Phường Quế Võ, Thành phố Bắc Ninh,
+                  <br className="address-break" />
+                  Việt Nam
+                </address>
+              </div>
+            </div>
+
+          </div>
+        </section>
       </header>
 
       <section className="hero">
@@ -597,7 +705,7 @@ export default function Home() {
           <div
             style={{
               marginTop: 12,
-              color: "#8093a5"
+              color: "#c4aeb3"
             }}
           >
             본 자료는 제품 사양 확인을 위한 참고 정보이며,
@@ -620,6 +728,71 @@ export default function Home() {
         />
       )}
     </main>
+  );
+}
+
+/* 담당자 연락처 카드 */
+function ContactCard({
+  person
+}: {
+  person: {
+    department: string;
+    name: string;
+    phones: string[];
+    emails: string[];
+  };
+}) {
+  return (
+    <div className="contact-card">
+      <div className="contact-card-top">
+        <div className="contact-avatar">
+          {person.name.charAt(0)}
+        </div>
+
+        <div className="contact-person-info">
+          <span className="contact-person-department">
+            {person.department === "KOREA HEAD OFFICE"
+              ? "KOREA"
+              : "VINA"}
+          </span>
+          <strong>{person.name}</strong>
+        </div>
+      </div>
+
+      <div className="contact-detail-list">
+
+        <div className="contact-detail-label">
+          <Phone size={13} />
+          <span>PHONE</span>
+        </div>
+
+        {person.phones.map(phone => (
+          <a
+            className="contact-detail-link"
+            href={`tel:${phone.replace(/\s/g, "")}`}
+            key={phone}
+          >
+            {phone}
+          </a>
+        ))}
+
+        <div className="contact-detail-label email-label">
+          <Mail size={13} />
+          <span>E-MAIL</span>
+        </div>
+
+        {person.emails.map(email => (
+          <a
+            className="contact-detail-link email-link"
+            href={`mailto:${email}`}
+            key={email}
+          >
+            {email}
+          </a>
+        ))}
+
+      </div>
+    </div>
   );
 }
 
