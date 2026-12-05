@@ -42,16 +42,19 @@ button {
   padding: 0 28px;
 }
 
+/* HEADER */
+
 .topbar {
   background: var(--navy);
   color: white;
 }
 
 .topinner {
-  height: 76px;
+  min-height: 76px;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 20px;
 }
 
 .brand {
@@ -96,6 +99,230 @@ button {
   font-size: 12px;
 }
 
+/* CONTACT SECTION */
+
+.contact-section {
+  padding-top: 15px;
+  padding-bottom: 22px;
+  border-top: 1px solid #ffffff25;
+}
+
+.contact-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 17px;
+}
+
+.contact-main-title {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .15em;
+  color: white;
+}
+
+.contact-sub-title {
+  color: #d8b8be;
+  font-size: 10px;
+  margin-top: 4px;
+  letter-spacing: .05em;
+}
+
+.contact-title-line {
+  width: 100px;
+  height: 1px;
+  background: #ffffff40;
+}
+
+.contact-department {
+  margin-bottom: 17px;
+}
+
+.contact-department-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 10px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  color: #f2dce0;
+}
+
+.department-number {
+  color: #e6aeb8;
+  font-size: 11px;
+}
+
+.department-korean {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: #d5b5bc;
+}
+
+.contact-card-grid {
+  display: grid;
+  gap: 13px;
+}
+
+.korea-grid {
+  grid-template-columns: minmax(240px, 1fr);
+}
+
+.vina-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.contact-card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #ffffff30;
+  border-radius: 11px;
+  background: #ffffff0d;
+  transition: background .2s, border-color .2s;
+}
+
+.contact-card:hover {
+  background: #ffffff17;
+  border-color: #ffffff65;
+}
+
+.contact-card-top {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #ffffff28;
+}
+
+.contact-avatar {
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #ffffff20;
+  border: 1px solid #ffffff40;
+  color: white;
+  font-weight: 800;
+  font-size: 15px;
+}
+
+.contact-person-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.contact-person-department {
+  font-size: 9px;
+  color: #e2b6be;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.contact-person-info strong {
+  font-size: 14px;
+  color: white;
+}
+
+.contact-detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 12px;
+}
+
+.contact-detail-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 1px;
+  color: #e4b8c0;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.contact-detail-link {
+  color: #f4e7e9;
+  font-size: 11px;
+  line-height: 1.6;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color .2s;
+}
+
+.contact-detail-link:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.email-label {
+  margin-top: 9px;
+}
+
+.email-link {
+  font-size: 10px;
+}
+
+/* COMPANY ADDRESS */
+
+.company-address-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 17px;
+  margin-top: 6px;
+  border: 1px solid #ffffff35;
+  border-radius: 10px;
+  background: #ffffff0c;
+}
+
+.address-icon {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  background: #ffffff1c;
+  color: #f3d6dc;
+}
+
+.address-content {
+  min-width: 0;
+}
+
+.address-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #e9b9c1;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  margin-bottom: 5px;
+}
+
+.address-title span {
+  color: #d5b5bc;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.company-address-box address {
+  color: #ffffff;
+  font-size: 11px;
+  line-height: 1.7;
+  font-style: normal;
+}
+
+/* HERO */
+
 .hero {
   background: linear-gradient(115deg, #641522, #A52B3D);
   color: white;
@@ -137,6 +364,8 @@ button {
   font-size: 11px;
   color: #e5c5cb;
 }
+
+/* MAIN */
 
 .main {
   padding: 28px 0 70px;
@@ -353,12 +582,16 @@ button {
   z-index: 5;
 }
 
+/* FOOTER */
+
 .footer {
   background: #45101a;
   color: #ddc4c9;
   padding: 28px 0;
   font-size: 11px;
 }
+
+/* MODAL */
 
 .modalback {
   position: fixed;
@@ -426,6 +659,8 @@ button {
   margin-top: 12px;
 }
 
+/* ADMIN */
+
 .adminwrap {
   max-width: 960px;
   margin: 38px auto;
@@ -490,6 +725,8 @@ button {
   border-top: 1px solid var(--line);
 }
 
+/* TABLET */
+
 @media(max-width:850px) {
   .filters {
     grid-template-columns: repeat(2, 1fr);
@@ -511,14 +748,24 @@ button {
     gap: 10px;
   }
 
+  .vina-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-card {
+    padding: 14px;
+  }
+
   .specgrid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
+/* MOBILE */
+
 @media(max-width:520px) {
   .topinner {
-    height: 66px;
+    min-height: 66px;
   }
 
   .brandname {
@@ -527,6 +774,64 @@ button {
 
   .toplinks a:first-child {
     display: none;
+  }
+
+  .contact-section {
+    padding-top: 13px;
+    padding-bottom: 17px;
+  }
+
+  .contact-title-line {
+    width: 45px;
+  }
+
+  .contact-sub-title {
+    font-size: 9px;
+  }
+
+  .contact-department {
+    margin-bottom: 14px;
+  }
+
+  .contact-card-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .contact-card {
+    padding: 13px;
+  }
+
+  .contact-card-top {
+    padding-bottom: 10px;
+  }
+
+  .contact-detail-list {
+    padding-top: 10px;
+    gap: 6px;
+  }
+
+  .contact-detail-link {
+    font-size: 12px;
+  }
+
+  .email-link {
+    font-size: 11px;
+  }
+
+  .company-address-box {
+    align-items: flex-start;
+    padding: 13px;
+    gap: 10px;
+  }
+
+  .address-title {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .company-address-box address {
+    font-size: 10px;
   }
 
   .hero {
