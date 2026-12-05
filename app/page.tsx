@@ -235,8 +235,6 @@ export default function Home() {
   return (
     <main>
       <header className="topbar">
-
-        {/* 회사 로고 및 메뉴 */}
         <div className="shell topinner">
           <div className="brand">
             <div className="brandmark">OS</div>
@@ -263,10 +261,8 @@ export default function Home() {
           </nav>
         </div>
 
-        {/* 담당자 연락처 영역 */}
         <section className="contact-section">
           <div className="shell">
-
             <div className="contact-title-row">
               <div>
                 <div className="contact-main-title">
@@ -279,7 +275,6 @@ export default function Home() {
               <div className="contact-title-line" />
             </div>
 
-            {/* 한국 본사 */}
             <div className="contact-department">
               <div className="contact-department-title">
                 <span className="department-number">01</span>
@@ -298,7 +293,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* 베트남 법인 */}
             <div className="contact-department">
               <div className="contact-department-title">
                 <span className="department-number">02</span>
@@ -317,7 +311,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* 회사 주소 */}
             <div className="company-address-box">
               <div className="address-icon">
                 <MapPin size={19} />
@@ -338,7 +331,6 @@ export default function Home() {
                 </address>
               </div>
             </div>
-
           </div>
         </section>
       </header>
@@ -731,7 +723,7 @@ export default function Home() {
   );
 }
 
-/* 담당자 연락처 카드 */
+/* 가로형 담당자 연락처 */
 function ContactCard({
   person
 }: {
@@ -760,37 +752,43 @@ function ContactCard({
       </div>
 
       <div className="contact-detail-list">
+        <div className="contact-detail-group">
+          <span className="contact-detail-label">
+            <Phone size={13} />
+            M.
+          </span>
 
-        <div className="contact-detail-label">
-          <Phone size={13} />
-          <span>PHONE</span>
+          <div className="contact-detail-values">
+            {person.phones.map(phone => (
+              <a
+                className="contact-detail-link"
+                href={`tel:${phone.replace(/\s/g, "")}`}
+                key={phone}
+              >
+                {phone}
+              </a>
+            ))}
+          </div>
         </div>
 
-        {person.phones.map(phone => (
-          <a
-            className="contact-detail-link"
-            href={`tel:${phone.replace(/\s/g, "")}`}
-            key={phone}
-          >
-            {phone}
-          </a>
-        ))}
+        <div className="contact-detail-group email-group">
+          <span className="contact-detail-label">
+            <Mail size={13} />
+            E.
+          </span>
 
-        <div className="contact-detail-label email-label">
-          <Mail size={13} />
-          <span>E-MAIL</span>
+          <div className="contact-detail-values">
+            {person.emails.map(email => (
+              <a
+                className="contact-detail-link email-link"
+                href={`mailto:${email}`}
+                key={email}
+              >
+                {email}
+              </a>
+            ))}
+          </div>
         </div>
-
-        {person.emails.map(email => (
-          <a
-            className="contact-detail-link email-link"
-            href={`mailto:${email}`}
-            key={email}
-          >
-            {email}
-          </a>
-        ))}
-
       </div>
     </div>
   );
