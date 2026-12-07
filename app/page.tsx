@@ -367,8 +367,8 @@ export default function Home() {
             </div>
 
             <div className="stat">
-              <strong>24/7</strong>
-              <span>온라인 제품 조회</span>
+              <strong>24시간</strong>
+  <span>상시 조회 가능</span>
             </div>
           </div>
         </div>
