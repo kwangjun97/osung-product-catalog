@@ -237,7 +237,11 @@ export default function Home() {
       <header className="topbar">
         <div className="shell topinner">
           <div className="brand">
-            <div className="brandmark">OS</div>
+            <img
+              className="brand-logo"
+              src="/osr-logo.png.png"
+              alt="OSR Logo"
+            />
             <div>
               <div className="brandname">O SUNG RF VINA</div>
               <div className="brandsub">
