@@ -54,9 +54,11 @@ const contacts = [
   }
 ];
 
+// 변경된 회사 주소
 const companyAddress =
-  "Lô CN1-1, Khu công nghiệp Quế Võ 3, Phường Quế Võ, Thành phố Bắc Ninh, Việt Nam";
+  "553F+CV3, Quế Võ, Bắc Ninh, 베트남";
 
+// 변경된 주소를 기준으로 Google Maps 연결
 const googleMapsUrl =
   "https://www.google.com/maps/search/?api=1&query=" +
   encodeURIComponent(companyAddress);
