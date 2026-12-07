@@ -56,7 +56,7 @@ const contacts = [
 
 // 회사 주소
 const companyAddress =
-  "553F+CV3, Quế Võ, Bắc Ninh, 베트남";
+  "Lô CN1-1, Khu công nghiệp Quế Võ 3, Phường Quế Võ, Thành phố Bắc Ninh, Việt Nam";
 
 // Google Maps 회사 장소 공유 링크
 const googleMapsUrl =
