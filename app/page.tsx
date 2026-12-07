@@ -38,12 +38,12 @@ const contacts = [
     department: "VINA CORPORATION",
     name: "신인수 법인장",
     phones: ["+84 96 330 8667", "+82 10 9907 9086"],
-    emails: ["shin.insu@osrvina.com", "bdvn@osungpaper.co.kr"]
+    emails: ["shin.insu@osrvina.com", "osrbusiness@osrvina.com"]
   },
   {
     department: "VINA CORPORATION",
     name: "김요한 과장",
-    phones: ["+84 34 847 0668", "+84 97 118 7213"],
+    phones: ["+84 34 847 0668", "+82 10 2230 0577"],
     emails: ["kim.yohan@osrvina.com", "osrbusiness@osrvina.com"]
   },
   {
