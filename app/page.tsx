@@ -54,6 +54,13 @@ const contacts = [
   }
 ];
 
+const companyAddress =
+  "Lô CN1-1, Khu công nghiệp Quế Võ 3, Phường Quế Võ, Thành phố Bắc Ninh, Việt Nam";
+
+const googleMapsUrl =
+  "https://www.google.com/maps/search/?api=1&query=" +
+  encodeURIComponent(companyAddress);
+
 export default function Home() {
   const [products, setProducts] = useState<Product[]>([]);
   const [count, setCount] = useState(0);
@@ -315,24 +322,65 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="company-address-box">
+            {/* 회사 주소 및 Google Maps 링크 */}
+            <div
+              className="company-address-box"
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: "16px",
+                flexWrap: "wrap",
+                width: "100%"
+              }}
+            >
               <div className="address-icon">
                 <MapPin size={19} />
               </div>
 
-              <div className="address-content">
+              <div
+                className="address-content"
+                style={{
+                  flex: "1 1 300px",
+                  minWidth: 0
+                }}
+              >
                 <div className="address-title">
                   COMPANY ADDRESS
                   <span>법인 소재지</span>
                 </div>
 
-                <address>
-                  Lô CN1-1, Khu công nghiệp Quế Võ 3,
-                  <br className="address-break" />
-                  Phường Quế Võ, Thành phố Bắc Ninh,
-                  <br className="address-break" />
-                  Việt Nam
+                <address
+                  style={{
+                    fontStyle: "normal",
+                    whiteSpace: "nowrap",
+                    overflowX: "auto",
+                    maxWidth: "100%",
+                    display: "block"
+                  }}
+                >
+                  {companyAddress}
                 </address>
+
+                <a
+                  href={googleMapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Google Maps에서 회사 위치 보기"
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "5px",
+                    marginTop: "9px",
+                    color: "#2875d0",
+                    fontSize: "13px",
+                    fontWeight: 600,
+                    textDecoration: "none"
+                  }}
+                >
+                  <MapPin size={14} />
+                  Google Maps에서 보기
+                  <ExternalLink size={12} />
+                </a>
               </div>
             </div>
           </div>
@@ -368,7 +416,7 @@ export default function Home() {
 
             <div className="stat">
               <strong>24시간</strong>
-  <span>상시 조회 가능</span>
+              <span>상시 조회 가능</span>
             </div>
           </div>
         </div>
