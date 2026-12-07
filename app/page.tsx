@@ -362,8 +362,8 @@ export default function Home() {
             </div>
 
             <div className="stat">
-              <strong>05</strong>
-              <span>제품 카테고리</span>
+              <strong>05 가지</strong>
+              <span>제품군</span>
             </div>
 
             <div className="stat">
