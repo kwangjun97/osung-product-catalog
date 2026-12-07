@@ -319,7 +319,7 @@ export default function Home() {
               <div className="address-content">
                 <div className="address-title">
                   COMPANY ADDRESS
-                  <span>본사 및 법인 소재지</span>
+                  <span>법인 소재지</span>
                 </div>
 
                 <address>
