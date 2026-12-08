@@ -2,11 +2,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --navy: #B83A4B;
-  --blue: #A92F42;
-  --line: #EAE3E5;
-  --muted: #747078;
-  --bg: #F7F6F7;
+  --navy: #641522;
+  --blue: #8B1E2D;
+  --line: #e4e9ef;
+  --muted: #667789;
+  --bg: #f7f5f5;
   --white: #fff;
 }
 
@@ -21,7 +21,7 @@ html {
 body {
   margin: 0;
   background: var(--bg);
-  color: #303038;
+  color: #302329;
   font-family: 'Noto Sans KR', Arial, sans-serif;
   font-size: 14px;
 }
@@ -83,7 +83,7 @@ button {
 
 .brandsub {
   font-size: 10px;
-  color: #FBE9EC;
+  color: #e2c4c9;
   letter-spacing: .16em;
   margin-top: 3px;
 }
@@ -95,7 +95,7 @@ button {
 }
 
 .toplinks a {
-  color: #FFF0F2;
+  color: #f0dfe2;
   text-decoration: none;
   font-size: 12px;
 }
@@ -105,7 +105,7 @@ button {
 .contact-section {
   padding-top: 15px;
   padding-bottom: 22px;
-  border-top: 1px solid #ffffff35;
+  border-top: 1px solid #ffffff25;
 }
 
 .contact-title-row {
@@ -123,7 +123,7 @@ button {
 }
 
 .contact-sub-title {
-  color: #F8DDE2;
+  color: #d8b8be;
   font-size: 10px;
   margin-top: 4px;
   letter-spacing: .05em;
@@ -132,7 +132,7 @@ button {
 .contact-title-line {
   width: 100px;
   height: 1px;
-  background: #ffffff55;
+  background: #ffffff40;
 }
 
 .contact-department {
@@ -147,11 +147,11 @@ button {
   font-size: 11px;
   font-weight: 800;
   letter-spacing: .12em;
-  color: #FFF0F2;
+  color: #f2dce0;
 }
 
 .department-number {
-  color: #FFD0D8;
+  color: #e6aeb8;
   font-size: 11px;
 }
 
@@ -159,7 +159,7 @@ button {
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0;
-  color: #F8DDE2;
+  color: #d5b5bc;
 }
 
 .contact-card-grid {
@@ -177,9 +177,9 @@ button {
   width: 100%;
   min-height: 68px;
   padding: 12px 18px;
-  border: 1px solid #ffffff45;
+  border: 1px solid #ffffff30;
   border-radius: 10px;
-  background: #ffffff12;
+  background: #ffffff0d;
   display: flex;
   align-items: center;
   gap: 25px;
@@ -187,8 +187,8 @@ button {
 }
 
 .contact-card:hover {
-  background: #ffffff20;
-  border-color: #ffffff80;
+  background: #ffffff17;
+  border-color: #ffffff65;
 }
 
 .contact-card-top {
@@ -206,8 +206,8 @@ button {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: #ffffff25;
-  border: 1px solid #ffffff55;
+  background: #ffffff20;
+  border: 1px solid #ffffff40;
   color: white;
   font-weight: 800;
   font-size: 15px;
@@ -222,7 +222,7 @@ button {
 
 .contact-person-department {
   font-size: 9px;
-  color: #FFE0E5;
+  color: #e2b6be;
   font-weight: 700;
   letter-spacing: .12em;
 }
@@ -255,7 +255,7 @@ button {
   justify-content: center;
   gap: 5px;
   flex-shrink: 0;
-  color: #FFE0E5;
+  color: #e4b8c0;
   font-size: 10px;
   font-weight: 800;
   letter-spacing: .08em;
@@ -271,7 +271,7 @@ button {
 }
 
 .contact-detail-link {
-  color: #FFF5F6;
+  color: #f4e7e9;
   font-size: 11px;
   line-height: 1.6;
   text-decoration: none;
@@ -301,9 +301,9 @@ button {
   gap: 14px;
   padding: 15px 17px;
   margin-top: 6px;
-  border: 1px solid #ffffff45;
+  border: 1px solid #ffffff35;
   border-radius: 10px;
-  background: #ffffff12;
+  background: #ffffff0c;
 }
 
 .address-icon {
@@ -313,8 +313,8 @@ button {
   border-radius: 9px;
   display: grid;
   place-items: center;
-  background: #ffffff25;
-  color: #FFF0F2;
+  background: #ffffff1c;
+  color: #f3d6dc;
 }
 
 .address-content {
@@ -325,7 +325,7 @@ button {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: #FFE0E5;
+  color: #e9b9c1;
   font-size: 10px;
   font-weight: 800;
   letter-spacing: .1em;
@@ -333,7 +333,7 @@ button {
 }
 
 .address-title span {
-  color: #F8DDE2;
+  color: #d5b5bc;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0;
@@ -349,7 +349,7 @@ button {
 /* HERO */
 
 .hero {
-  background: linear-gradient(115deg, #A92F42, #C94B5C);
+  background: linear-gradient(115deg, #641522, #A52B3D);
   color: white;
   padding: 46px 0 42px;
 }
@@ -357,7 +357,7 @@ button {
 .eyebrow {
   font-size: 11px;
   letter-spacing: .22em;
-  color: #FFE0E5;
+  color: #e8b9c1;
   font-weight: 700;
 }
 
@@ -369,7 +369,7 @@ button {
 }
 
 .hero p {
-  color: #FFF0F2;
+  color: #f0d9dd;
   margin: 0;
   line-height: 1.7;
 }
@@ -387,7 +387,7 @@ button {
 
 .stat span {
   font-size: 11px;
-  color: #FFE0E5;
+  color: #e5c5cb;
 }
 
 /* MAIN */
@@ -435,7 +435,7 @@ button {
   display: block;
   font-size: 11px;
   font-weight: 700;
-  color: #6D6266;
+  color: #6f5960;
   margin: 0 0 7px;
 }
 
@@ -444,26 +444,26 @@ button {
 .searchbox {
   width: 100%;
   height: 41px;
-  border: 1px solid #E7DEE1;
+  border: 1px solid #e3dadd;
   border-radius: 8px;
   padding: 0 11px;
   background: white;
-  color: #383238;
+  color: #382a2e;
   outline: none;
 }
 
 .field input:focus,
 .field select:focus {
-  border-color: #B83A4B;
-  box-shadow: 0 0 0 3px #F9E9EC;
+  border-color: #A52B3D;
+  box-shadow: 0 0 0 3px #f8e9ec;
 }
 
 .btn {
-  border: 1px solid #E7DEE1;
+  border: 1px solid #e3dadd;
   background: white;
   border-radius: 8px;
   padding: 9px 13px;
-  color: #594A4E;
+  color: #59434a;
   font-weight: 600;
   font-size: 12px;
 }
@@ -472,11 +472,6 @@ button {
   background: var(--blue);
   border-color: var(--blue);
   color: white;
-}
-
-.btn.primary:hover {
-  background: #922D3D;
-  border-color: #922D3D;
 }
 
 .btn.dark {
@@ -502,7 +497,7 @@ button {
 }
 
 .resultcount b {
-  color: #B83A4B;
+  color: #8B1E2D;
 }
 
 .tablewrap {
@@ -519,8 +514,8 @@ button {
 }
 
 .products th {
-  background: #F9EAED;
-  color: #75414A;
+  background: #f7eff1;
+  color: #72515a;
   font-size: 11px;
   text-align: left;
   padding: 13px 12px;
@@ -529,13 +524,13 @@ button {
 
 .products td {
   padding: 13px 12px;
-  border-top: 1px solid #F1E9EB;
+  border-top: 1px solid #f0e9eb;
   vertical-align: middle;
   font-size: 12px;
 }
 
 .products tr:hover td {
-  background: #FFFAFB;
+  background: #fdf8f9;
 }
 
 /* 6개 물성 항목 전체 가운데 정렬 */
@@ -548,7 +543,7 @@ button {
 
 .code {
   font-weight: 800;
-  color: #B83A4B;
+  color: #8B1E2D;
   letter-spacing: .01em;
 }
 
@@ -556,8 +551,8 @@ button {
   display: inline-flex;
   padding: 4px 8px;
   border-radius: 20px;
-  background: #F9EAED;
-  color: #922D3D;
+  background: #f7e9ec;
+  color: #842637;
   font-size: 10px;
   font-weight: 700;
   white-space: nowrap;
@@ -585,7 +580,7 @@ button {
 }
 
 .checkbox {
-  accent-color: #B83A4B;
+  accent-color: #8B1E2D;
   width: 15px;
   height: 15px;
 }
@@ -601,21 +596,21 @@ button {
 .empty {
   padding: 55px 20px;
   text-align: center;
-  color: #83777B;
+  color: #83737a;
 }
 
 .comparebar {
   position: sticky;
   bottom: 12px;
   margin: 14px auto 0;
-  background: #A92F42;
+  background: #641522;
   color: white;
   padding: 13px 16px;
   border-radius: 12px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  box-shadow: 0 8px 24px #A92F4240;
+  box-shadow: 0 8px 24px #64152244;
   max-width: 780px;
   z-index: 5;
 }
@@ -623,8 +618,8 @@ button {
 /* FOOTER */
 
 .footer {
-  background: #852638;
-  color: #F8E5E8;
+  background: #45101a;
+  color: #ddc4c9;
   padding: 28px 0;
   font-size: 11px;
 }
@@ -690,7 +685,7 @@ button {
 }
 
 .detailtext {
-  background: #FBF3F5;
+  background: #f8f3f4;
   padding: 14px;
   border-radius: 9px;
   line-height: 1.7;
@@ -719,11 +714,11 @@ button {
 }
 
 .notice {
-  background: #F9EAED;
-  border: 1px solid #EED0D6;
+  background: #f7eff1;
+  border: 1px solid #ead2d7;
   padding: 12px;
   border-radius: 8px;
-  color: #843744;
+  color: #793442;
   font-size: 12px;
   line-height: 1.7;
 }
@@ -747,11 +742,11 @@ button {
 }
 
 .uploadbox {
-  border: 1px dashed #D49AA5;
+  border: 1px dashed #c59aa2;
   border-radius: 10px;
   padding: 24px;
   text-align: center;
-  background: #FCF7F8;
+  background: #fcf8f9;
 }
 
 .historyitem {
@@ -881,7 +876,7 @@ button {
     flex: none;
     width: 100%;
     padding-bottom: 9px;
-    border-bottom: 1px solid #ffffff35;
+    border-bottom: 1px solid #ffffff28;
   }
 
   .contact-avatar {
