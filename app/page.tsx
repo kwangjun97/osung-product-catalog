@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect, useState } from "react";
@@ -593,8 +592,10 @@ export default function Home() {
                 <th>색상</th>
                 <th>두께<br />(㎛)</th>
                 <th>이형력<br />(gf/25mm)</th>
+                <th>이형력 공차<br />(gf/25mm)</th>
                 <th>잔류점착률<br />(%)</th>
                 <th>점착력<br />(gf/25mm)</th>
+                <th>점착력 공차<br />(gf/25mm)</th>
                 <th>특성</th>
                 <th>상세</th>
               </tr>
@@ -603,7 +604,7 @@ export default function Home() {
             <tbody>
               {loading ? (
                 <tr>
-                  <td colSpan={10}>
+                  <td colSpan={12}>
                     <div className="empty">
                       제품 정보를 불러오는 중입니다...
                     </div>
@@ -611,7 +612,7 @@ export default function Home() {
                 </tr>
               ) : products.length === 0 ? (
                 <tr>
-                  <td colSpan={10}>
+                  <td colSpan={12}>
                     <div className="empty">
                       검색 조건에 해당하는 제품이 없습니다.
                     </div>
@@ -650,12 +651,20 @@ export default function Home() {
                       {p.release_force || "-"}
                     </td>
 
+                    <td className="num tolerance-cell">
+                      {p.release_tolerance || "-"}
+                    </td>
+
                     <td className="num">
                       {p.residual_adhesion || "-"}
                     </td>
 
                     <td className="num">
                       {p.tack_force || "-"}
+                    </td>
+
+                    <td className="num tolerance-cell">
+                      {p.tack_tolerance || "-"}
                     </td>
 
                     <td>{p.characteristics || "-"}</td>
