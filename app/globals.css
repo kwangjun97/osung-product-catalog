@@ -506,7 +506,7 @@ button {
   border-radius: 12px;
 }
 
-/* 제품 목록 테이블 - 공차 열 추가 공간 확보 */
+/* PRODUCT TABLE */
 
 .products {
   width: 100%;
@@ -536,14 +536,23 @@ button {
   background: #fdf8f9;
 }
 
-/* 이형력 공차 및 점착력 공차 열 */
+/* RELEASE FORCE AND TACK FORCE - CENTER ALIGNMENT ONLY */
+
+.products th:nth-child(6),
+.products td:nth-child(6),
+.products th:nth-child(9),
+.products td:nth-child(9) {
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* TOLERANCE COLUMNS - KEEP EXISTING ALIGNMENT */
 
 .products th:nth-child(7),
 .products td:nth-child(7),
 .products th:nth-child(10),
 .products td:nth-child(10) {
   min-width: 125px;
-  text-align: center;
   white-space: nowrap;
 }
 
@@ -552,7 +561,7 @@ button {
   color: #641522;
 }
 
-/* 특성 열 */
+/* CHARACTERISTICS */
 
 .products th:nth-child(11),
 .products td:nth-child(11) {
