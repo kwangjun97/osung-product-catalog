@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
 
 :root {
@@ -506,12 +507,10 @@ button {
   border-radius: 12px;
 }
 
-/* PRODUCT TABLE */
-
 .products {
   width: 100%;
   border-collapse: collapse;
-  min-width: 1240px;
+  min-width: 980px;
 }
 
 .products th {
@@ -521,8 +520,6 @@ button {
   text-align: left;
   padding: 13px 12px;
   white-space: nowrap;
-  line-height: 1.5;
-  vertical-align: middle;
 }
 
 .products td {
@@ -536,38 +533,12 @@ button {
   background: #fdf8f9;
 }
 
-/* RELEASE FORCE AND TACK FORCE - CENTER ALIGNMENT ONLY */
+/* 6개 물성 항목 전체 가운데 정렬 */
 
-.products th:nth-child(6),
-.products td:nth-child(6),
-.products th:nth-child(9),
-.products td:nth-child(9) {
-  text-align: center;
+.products th:nth-child(n+5):nth-child(-n+10),
+.products td:nth-child(n+5):nth-child(-n+10) {
+  text-align: center !important;
   vertical-align: middle;
-}
-
-/* TOLERANCE COLUMNS - KEEP EXISTING ALIGNMENT */
-
-.products th:nth-child(7),
-.products td:nth-child(7),
-.products th:nth-child(10),
-.products td:nth-child(10) {
-  min-width: 125px;
-  white-space: nowrap;
-}
-
-.products .tolerance-cell {
-  font-weight: 600;
-  color: #641522;
-}
-
-/* CHARACTERISTICS */
-
-.products th:nth-child(11),
-.products td:nth-child(11) {
-  min-width: 190px;
-  white-space: normal;
-  line-height: 1.6;
 }
 
 .code {
