@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useState } from "react";
@@ -536,6 +537,7 @@ export default function Home() {
                 {[
                   "전체",
                   "OVER 90",
+                  "OVER 85",
                   "OVER 80",
                   "90±5",
                   "OVER 70"
